@@ -1,7 +1,7 @@
 # Day 09 – Prompt Engineering
 
 **Date:** 08 December 2026  
-**Time Spent:** [Actual time]
+**Time Spent:** 45 minutes
 
 ## Topic and Work Completed
 
