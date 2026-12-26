@@ -1,9 +1,8 @@
 # NISHA P
 **Aspiring Software Developer | B.E. Computer Science and Engineering**
 
-Chennai, Tamil Nadu, India  
-Phone: [Your phone number]  
-Email: [Professional email address]  
+Chennai, Tamil Nadu, India   
+Email:   
 LinkedIn: [LinkedIn profile URL]  
 GitHub: [GitHub profile URL]
 
