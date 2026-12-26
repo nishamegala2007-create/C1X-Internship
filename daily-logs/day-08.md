@@ -1,7 +1,7 @@
 # Day 08 – Introduction to Large Language Models
 
-**Date:** [Actual date]
-**Time Spent:** [Actual time]
+**Date:** 07.12.2026
+**Time Spent:** 45 minutes
 
 ## Topic and Work Completed
 
