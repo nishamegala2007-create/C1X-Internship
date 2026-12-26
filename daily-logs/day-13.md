@@ -1,12 +1,10 @@
 # NISHA P
 **Aspiring Software Developer | B.E. Computer Science and Engineering**
 
-Chennai, Tamil Nadu, India   
-Email:   
-LinkedIn: [LinkedIn profile URL]  
-GitHub: [GitHub profile URL]
-
----
+Chennai, Tamil Nadu, India  
+Email: sec25cs452@sairamtap.edu.in 
+LinkedIn: www.linkedin.com/in/nisha-prabhakaran-5334b5308
+GitHub: https://github.com/nishamegala2007-create
 
 ## CAREER OBJECTIVE
 
